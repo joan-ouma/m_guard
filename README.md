@@ -36,5 +36,8 @@ Boda bodas are a vital part of Kenya's economy, but riders face immense risks, i
    ```
 4. The dashboard will be available at `http://localhost:4200` (or as configured).
 
+## Credits
+This project was part of the 2026 KamiLimu Innovation Competitions for Cohort 10 Mentees. Special thanks to **KamiLimu** for the opportunity and to our partner **Stephen Chacha** for his contribution to MGuard.
+
 ## License 
 This project is licensed under the MIT License - see the LICENSE file for details.
